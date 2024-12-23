@@ -3,7 +3,7 @@
 ## Introduzione
 
 Questa guida ti aiuterà a configurare e utilizzare il sito dei punti. Si presume che tu abbia familiarità con Git/GitHub, Python e i database. Se non conosci questi strumenti, ti consigliamo di acquisire una conoscenza di base prima di procedere.  
-Se durante la lettura di questa wiki non conosci il significato di qualche termine, puoi trovare delle risorse di apprendimento utili [qui](Risorse di apprendimento), comprese quelle che gli sviluppatori hanno usato per imparare.
+Se durante la lettura di questa wiki non conosci il significato di qualche termine, puoi trovare delle risorse di apprendimento utili [[qui|Risorse per l'apprendimento]], comprese quelle che gli sviluppatori hanno usato per imparare.
 
 ---
 
@@ -73,7 +73,7 @@ Una volta creato l'account amministratore, accedi al sito utilizzando le credenz
 
 ### Gestione dei punti e creazione di nuovi account
 
-Per modificare i punti o aggiungere nuovi account non amministrativi, è necessario caricare un file Excel formattato correttamente. Consulta il [formato specifico](Formattazione del file excel) per assicurarti che il file sia compatibile.
+Per modificare i punti o aggiungere nuovi account non amministrativi, è necessario caricare un file Excel formattato correttamente. Consulta il [[formato specifico|Formattazione del file excel]] per assicurarti che il file sia compatibile.
 
 ### Risorse future
 
