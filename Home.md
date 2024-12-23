@@ -12,4 +12,4 @@ Questa wiki è stata creata per aiutarti a comprendere e utilizzare il progetto.
 ## FAQ
 
 ### **Q: Come faccio ad avviare il sito?**  
-**A:** Se è la prima volta che provi ad avviare il sito, ci sono alcuni passaggi iniziali che devi completare. Puoi trovare tutti i dettagli nella guida dedicata: [Avvio del sito](#).
+**A:** Se è la prima volta che provi ad avviare il sito, ci sono alcuni passaggi iniziali che devi completare. Puoi trovare tutti i dettagli nella guida dedicata: [[Avvio del sito|Avvio del sito]].
