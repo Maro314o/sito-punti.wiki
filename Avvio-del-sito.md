@@ -73,7 +73,7 @@ Una volta creato l'account amministratore, accedi al sito utilizzando le credenz
 
 ### Gestione dei punti e creazione di nuovi account
 
-Per modificare i punti o aggiungere nuovi account non amministrativi, è necessario caricare un file Excel formattato correttamente. Consulta il formato specifico(Formattazione del file excel) per assicurarti che il file sia compatibile.
+Per modificare i punti o aggiungere nuovi account non amministrativi, è necessario caricare un file Excel formattato correttamente. Consulta il [formato specifico](Formattazione del file excel) per assicurarti che il file sia compatibile.
 
 ### Risorse future
 
