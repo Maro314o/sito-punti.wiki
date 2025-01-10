@@ -10,7 +10,7 @@ Se durante la lettura di questa wiki incontri termini o concetti che non conosci
 
 ## 1. Clonare la repository e installare le librerie
 
-Dopo aver clonato la repository, è necessario installare le librerie richieste. Per una gestione più pulita delle dipendenze, si consiglia di utilizzare un ambiente virtuale Python.  
+Dopo aver forkato e clonato la repositoria, è necessario installare le librerie richieste. Per una gestione più pulita delle dipendenze, si consiglia di utilizzare un ambiente virtuale Python.  
 **Nota:** I passaggi descritti sono stati testati solo con Python 3.11.4. Versioni successive potrebbero non funzionare correttamente.
 
 ### Creare un ambiente virtuale:
