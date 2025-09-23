@@ -24,4 +24,4 @@ Questa wiki è stata creata per aiutarti a comprendere e utilizzare il progetto.
 **A:** Se è la prima volta che provi ad avviare il sito, ci sono alcuni passaggi iniziali che devi completare. Puoi trovare tutti i dettagli nella guida dedicata: [[Avvio del sito|Avvio del sito]].
 
 ### **Q: Non ho idea di come funzionano queste cose, un po' di aiuto?**  
-**A:** Sono disponibili delle dispense utili con risorse di apprendimento. Le trovi qui: [[Risorse per l'apprendimento|Risorse per l'apprendimento]].
+**A:** Sono disponibili delle dispense utili con risorse di apprendimento. Le trovi qui: [[Risorse per apprendimento|Risorse per apprendimento]].
