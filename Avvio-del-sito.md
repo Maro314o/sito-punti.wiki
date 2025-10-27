@@ -4,7 +4,7 @@
 ## Introduzione
 
 Questa guida ti aiuterà a configurare e utilizzare il sito dei punti. Si presume che tu abbia familiarità con Git/GitHub, Python e i database. Se non conosci questi strumenti, ti consigliamo di acquisire una conoscenza di base prima di procedere.  
-Se durante la lettura di questa wiki incontri termini o concetti che non conosci o ti risultano poco chiari, consulta le risorse di apprendimento disponibili [[qui|Risorse per l'apprendimento]], comprese quelle utilizzate dagli sviluppatori.
+Se durante la lettura di questa wiki incontri termini o concetti che non conosci o ti risultano poco chiari, consulta le risorse di apprendimento disponibili [[qui|Risorse per apprendimento]], comprese quelle utilizzate dagli sviluppatori.
 
 ---
 
