@@ -25,3 +25,6 @@ Questa wiki è stata creata per aiutarti a comprendere e utilizzare il progetto.
 
 ### **Q: Non ho idea di come funzionano queste cose, un po' di aiuto?**  
 **A:** Sono disponibili delle dispense utili con risorse di apprendimento. Le trovi qui: [[Risorse per apprendimento|Risorse per apprendimento]].
+
+### **Q: Mi sono dimenticato la password da admin...**  
+**A:** Ti basta semplicemente cancellare il database e ripetere la procedura specificata nell' [[Avvio del sito|Avvio del sito]].
