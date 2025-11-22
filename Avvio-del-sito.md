@@ -10,37 +10,19 @@ Se durante la lettura di questa wiki incontri termini o concetti che non conosci
 
 ## 1. Clonare la repository e installare le librerie
 
-Dopo aver forkato e clonato la repositoria, è necessario installare le librerie richieste. Per una gestione più pulita delle dipendenze, si consiglia di utilizzare un ambiente virtuale Python.  
-**Nota:** I passaggi descritti sono stati testati solo con Python 3.11.4. Versioni successive potrebbero non funzionare correttamente.
-
-### Creare un ambiente virtuale:
-
-Le librerie necessarie sono elencate nel file `requirements.txt`. Segui questi passaggi per configurare un ambiente virtuale e installare le librerie:
-```bash
-python3 -m venv .venv  
-source .venv/bin/activate  # Per macOS/Linux  
-.\.venv\Scripts\activate  # Per Windows  
-pip install -r requirements.txt
-```
-
-Se riscontri problemi:
-- Verifica che la versione di `Werkzeug` sia `2.2.2`.
-- Controlla di utilizzare la versione di Python consigliata.
-
----
+Dopo aver forkato e clonato la repositoria, è necessario installare le librerie richieste e una versione di python che le supporta,per fare questo questo progetto usa un project manager chiamato [uv](https://docs.astral.sh/uv/).
+Installalo e poi continua al prossimo punto
 
 ## 2. Avviare il sito
 
-Per avviare il sito, esegui il seguente comando nella directory principale della repository:
+Per avviare il sito (e scaricare tutte le librerie in automatico) , esegui il seguente comando nella directory principale della repository:
 ```bash
-python3 main.py
+uv run python main.py
 ```
 
-Il comando avvierà un server locale disponibile all'indirizzo `http://127.0.0.1:5000`.  
+Il comando,dopo aver scaricato le liberie necessarie,avvierà un server locale disponibile all'indirizzo `http://127.0.0.1:5000`.  
 Potrai accedere alle pagine pubbliche tramite il browser. Per utilizzare le funzionalità riservate, come la gestione dei punti o il caricamento di file Excel, è necessario configurare un account amministratore. Il processo per creare il primo account amministratore è descritto nella sezione successiva.
-
 ---
-
 ## 2.5. Configurare una secret key
 
 La **secret key** è utilizzata per la crittografia dei dati trasmessi. Per lo sviluppo o il testing puoi saltare questo passaggio. Se invece desideri configurarla, segui queste istruzioni:
