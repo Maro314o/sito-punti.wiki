@@ -19,9 +19,9 @@ Per avviare il sito (e scaricare tutte le librerie in automatico) , esegui il se
 ```bash
 uv run python main.py
 ```
-
 Il comando,dopo aver scaricato le liberie necessarie,avvierà un server locale disponibile all'indirizzo `http://127.0.0.1:5000`.  
 Potrai accedere alle pagine pubbliche tramite il browser. Per utilizzare le funzionalità riservate, come la gestione dei punti o il caricamento di file Excel, è necessario configurare un account amministratore. Il processo per creare il primo account amministratore è descritto nella sezione successiva.
+
 ---
 ## 2.5. Configurare una secret key
 
